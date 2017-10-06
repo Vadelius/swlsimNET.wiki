@@ -3,6 +3,7 @@
 
 * [Introduction](https://github.com/Vadelius/swlsimNET/wiki)
 * [Changelog](https://github.com/Vadelius/swlsimNET/blob/master/CHANGELOG.md)
+* [APL Syntax] (APL Syntax)
 * [Action Priority Lists](APLs)
 * [swlsim on Discord](https://discord.gg/BkCH4e5)
 
