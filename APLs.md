@@ -17,3 +17,13 @@ Here is a simplified Blood/Fist actions list:
     Blood.Desecrate, Buff.Savagery.Active
     Blood.Maleficium, Blood.Energy > 10
     Blood.Torment
+
+Here is a simplified Pistol/Fist actions list:
+
+    Pistol.KillBlind, Buff.RedChambers || Buff.BlueChambers || Buff.WhiteChambers
+    Fist.Savagery
+    Pistol.Flourish, Pistol.Energy < 11
+    Pistol.TrickShot, Buff.Savagery.Active
+    Pistol.Dualshot, Pistol.Energy > 12 || Buff.RedChambers || Buff.BlueChambers || Buff.WhiteChambers
+    Pistol.HairTrigger
+
