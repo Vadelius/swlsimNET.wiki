@@ -33,6 +33,7 @@ _For all purposes same as using explicit *WeaponName.GimmickResource* defined ab
 * Paradox, double
 * Rage, double
 * Shells, double
+* Grenade, bool
 
 # Spells
 
